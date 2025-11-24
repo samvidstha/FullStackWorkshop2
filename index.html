@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="hero">
+    <video autoplay loop muted id="video-background">
+        <source src="dom.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <nav class="navbar">
+        <div class="myport">My Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#details">Details</a></li>
+            <li><a href="#projects">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        
+    </nav>
+
+    <div class="hero-content">
+        <h1>Hi, I'm Samvid Shrestha 👋</h1>
+        <p>Frontend Developer | Creative Thinker 💡</p>
+    </div>
+</header>	
+
+<section id="details">
+    
+    <div class="details-card">
+        <img src="don.png" alt="My Photo" id="myphoto">
+        <h3>Samvid Shrestha</h3>
+        <p>📍 Kathmandu, Nepal</p>
+        <p>💻 Frontend Developer</p>
+        <p>📧 samvid@gmail.com</p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Achievements</h2>
+    <div id="projects-grid">
+        <div class="project-card">Manager of Liverpool FC</div>
+        <div class="project-card">CEO of Apple, Caloifornia</div>
+        <div class="project-card">Supporter Of Cristiano Ronaldo</div>
+        <div class="project-card">Manager of Liverpool FC</div>
+        <div class="project-card">CEO of Apple, Caloifornia</div>
+        
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="contact-container">
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" rows="4" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div id="form-message"></div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 My Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
